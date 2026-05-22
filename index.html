@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorriso+ Odontologia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="navbar-container">
+        
+        <a href="#inicio" class="logo">
+            <img src="Logo Completo.webp" alt="Sorriso+ Odontologia" class="logo-img">
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#" class="nav-link active">Início</a>
+                <a href="#tratamentos" class="nav-link">Tratamento</a>
+                <a href="#historia" class="nav-link">Depoimento</a>
+                <a href="#agendamento" class="nav-link">Agendar</a>
+            </nav>
+            
+            <div class="social-icons">
+                <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="social-icon" aria-label="Localização"><i class="far fa-smile"></i></a>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Sorria com<br><span class="highlight">confiança</span></h1>
+                <div class="hero-image-placeholder">
+                    <div class="image-overlay-text">
+                        <i class="fa-solid fa-camera placeholder-icon"></i>
+                        <p>[ Imagem da Recepção e Casal - Figma ]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="floating-form-card" id="agendamento">
+                <h3 class="form-title">Agende sua consulta!</h3>
+                <form id="heroForm" class="appointment-form">
+                    <div class="form-group">
+                        <input type="text" id="heroName" name="name" placeholder="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="heroEmail" name="email" placeholder="email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="heroPhone" name="phone" placeholder="Telefone" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="heroMessage" name="message" placeholder="Motivo" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Agendar Avaliação</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section" id="tratamentos">
+        <div class="section-header">
+            <p class="section-subtitle">Solicite seu Atendimento</p>
+            <h2 class="section-title">TRANSFORME SEU SORRISO!</h2>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-image-circle">
+                    <span class="circle-placeholder">Lentes</span>
+                </div>
+                <h4 class="service-card-title">Lentes de Contatos</h4>
+                <p class="service-card-text">As lentes de contato dentais são facetas ultrafinas de porcelana aplicadas sobre a superfície do dente.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-image-circle">
+                    <span class="circle-placeholder">Clareamento</span>
+                </div>
+                <h4 class="service-card-title">Clareamento Dental</h4>
+                <p class="service-card-text">Embora nossos dentes não sejam, por natureza, brancos, a maioria das pessoas acredita que pode melhorar o seu sorriso.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-image-circle">
+                    <span class="circle-placeholder">Alinhadores</span>
+                </div>
+                <h4 class="service-card-title">Alinhadores Invisíveis</h4>
+                <p class="service-card-text">Aparelhos modernos e quase impercetíveis que corrigem a posição dos seus dentes de forma totalmente discreta.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-image-circle">
+                    <span class="circle-placeholder">Implantodontia</span>
+                </div>
+                <h4 class="service-card-title">Implantodontia</h4>
+                <p class="service-card-text">Destina-se ao tratamento do edentulismo com reabilitações protéticas suportadas por implantes dentários.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-image-circle">
+                    <span class="circle-placeholder">Endodontia</span>
+                </div>
+                <h4 class="service-card-title">Endodontia</h4>
+                <p class="service-card-text">Consiste na remoção da polpa do dente, tecido encontrado na sua parte interna quando danificado.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-image-circle">
+                    <span class="circle-placeholder">Ortodontia</span>
+                </div>
+                <h4 class="service-card-title">Ortodontia</h4>
+                <p class="service-card-text">Estudo, prevenção e tratamento dos problemas de crescimento e desenvolvimento da face.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="history-section" id="historia">
+        <div class="history-container">
+            <div class="history-image-wrapper">
+                <div class="history-image-placeholder">
+                    <i class="fa-solid fa-building placeholder-icon"></i>
+                    <p>[ Imagem da Fachada da Clínica ]</p>
+                </div>
+            </div>
+            <div class="history-content">
+                <div class="history-badge">
+                    <span class="badge-years">10 Anos</span>
+                    <span class="badge-divider"></span>
+                    <span class="badge-brand">Sorriso+</span>
+                </div>
+                <h2 class="history-title">NOSSA HISTÓRIA</h2>
+                <div class="history-text">
+                    <p>Em 2015, a Sorriso+ nascia como uma pequena clínica movida por um grande sonho: transformar vidas através do sorriso. Dez anos depois, seguimos com o mesmo propósito, agora somando muito mais experiência.</p>
+                    <p>Nossa trajetória é feita de histórias reais: a mãe que recupera sua autoconfiança, o jovem que inicia um novo ciclo... Somos uma empresa feita de pessoas que se importam com pessoas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="features-container">
+            <h3 class="features-main-title">POR QUE A SORRISO+ É DIFERENTE?</h3>
+            <p class="features-main-subtitle">Cuidar do sorriso é também cuidar de quem está por trás dele. Baseamos tudo em quatro pilares fundamentais.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-circle">🛋️</div>
+                    <h5 class="feature-card-title">Consultórios Modernos</h5>
+                    <p class="feature-card-text">Ambientes acolhedores pensados para o seu bem-estar completo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-circle">👨‍⚕️</div>
+                    <h5 class="feature-card-title">Profissionais Qualificados</h5>
+                    <p class="feature-card-text">Dentistas especialistas que alinham conhecimento técnico com atendimento humano.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-circle">📍</div>
+                    <h5 class="feature-card-title">Presença Nacional</h5>
+                    <p class="feature-card-text">Sempre uma Sorriso+ pertinho de si em qualquer região do país.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-circle">⏱️</div>
+                    <h5 class="feature-card-title">Atendimento Ágil</h5>
+                    <p class="feature-card-text">Estrutura de ponta garantindo processos dinâmicos, respeitando o seu tempo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location-booking-section">
+        <div class="location-booking-container">
+            <div class="map-column">
+                <h4 class="column-title">Localização</h4>
+                <div class="map-placeholder">
+                    <i class="fa-solid fa-map-marked-alt placeholder-icon"></i>
+                    <p>[ Elemento de Mapa Figma / Região de Santo André ]</p>
+                </div>
+            </div>
+            <div class="form-column">
+                <h4 class="column-title">Solicite seu agendamento</h4>
+                <form id="footerForm" class="footer-appointment-form">
+                    <div class="form-row full-width"><input type="text" placeholder="nome" required></div>
+                    <div class="form-row split-width">
+                        <input type="email" placeholder="email" required>
+                        <input type="tel" placeholder="Telefone" required>
+                    </div>
+                    <div class="form-row full-width"><textarea placeholder="Motivo" rows="2" required></textarea></div>
+                    <button type="submit" class="btn-submit">Agendar Avaliação</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <div class="logo">
+                    <i class="fa-solid fa-tooth logo-icon"></i>
+                    <span class="logo-text">Sorriso<span class="plus-sign">+</span></span>
+                </div>
+                <p class="footer-brand-subtext">ODONTOLOGIA</p>
+            </div>
+            <div class="footer-info-column">
+                <h5 class="info-title">Localização</h5>
+                <p class="info-detail">Rua __________, nº xxx</p>
+                <p class="info-detail">Jardim, Santo André – SP</p>
+            </div>
+            <div class="footer-info-column">
+                <h5 class="info-title">Atendimento</h5>
+                <p class="info-detail">Tel: (11) xxxx-xxxx</p>
+                <p class="info-detail">Segunda a sexta feira: 8:00 às 18:00</p>
+            </div>
+            <div class="footer-seals-column">
+                <div class="seal-card seal-abf">
+                    <span class="seal-header">ABF FRANQUIA</span>
+                    <span class="seal-main">EXCELÊNCIA</span>
+                    <span class="seal-sub">FRANCHISING</span>
+                    <span class="seal-year">2025</span>
+                </div>
+                <div class="seal-card seal-magazine">
+                    <span class="seal-header">Pequenas Empresas</span>
+                    <span class="seal-main">MELHORES</span>
+                    <span class="seal-sub">FRANQUIAS</span>
+                    <span class="seal-year-orange">2024</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
